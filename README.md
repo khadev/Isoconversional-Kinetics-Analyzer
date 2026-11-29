@@ -37,11 +37,11 @@ Built entirely on **NumPy + pandas** with a strict **Zero-SciPy dependency** for
 
 ## 🖼️ Screenshots
 
-| Startup Splash Screen | Import Wizard (Raw Data) | (Auto-Detect Peak) |
+| Startup Splash Screen | Auto-Detect Peak |
 |:---:|:---:|
-| ![Splash Screen](screenshots/splash_screen.png) | ![Auto detect peak](screenshots/auto_detect_peak.png) |
-| **Model Fitting (Coats-Redfern)** | **Arrhenius Life Time Prediction** |
-| ![Model Fitting](screenshots/model_fitting_tab.png) | ![Prediction](screenshots/life_time_prediction.png) |
+| ![Splash Screen](screenshots/splash_screen.png) | ![Auto Detect Peak](screenshots/auto_detect_peak.png) |
+| **Model Fitting (Coats-Redfern)** | **Arrhenius Lifetime Prediction** |
+| ![Model Fitting](screenshots/model_fitting_tab.png) | ![Lifetime Prediction](screenshots/life_time_prediction.png) |
 
 ---
 
