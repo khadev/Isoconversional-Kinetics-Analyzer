@@ -44,25 +44,23 @@ Built entirely on **NumPy + pandas** with a strict **Zero-SciPy dependency** for
 | ![Model Fitting](screenshots/model_fitting_tab.png) | ![Lifetime Prediction](screenshots/life_time_prediction.png) |
 
 ---
-
 ## 🔬 The Six Methods
 
-The software implements six standard isoconversional methods from scratch:
+The software implements six standard isoconversional methods from scratch using NumPy:
 
 | Method | Type | Core Equation |
 | :--- | :--- | :--- |
-| **Friedman** | Differential | \(\ln(\beta \cdot d\alpha/dT) = \ln(A \cdot f(\alpha)) - E_a/(RT)\) |
-| **FWO** | Integral | \(\ln(\beta) = \text{const} - 1.052 \cdot E_a/(RT)\) |
-| **KAS** | Integral | \(\ln(\beta/T^2) = \text{const} - E_a/(RT)\) |
-| **Starink** | Integral | \(\ln(\beta/T^{1.92}) = \text{const} - 1.0008 \cdot E_a/(RT)\) |
-| **Vyazovkin** | Iterative | Minimizes the non-linear objective \(\Phi(E_a)\) (2001 windowed form) |
-| **KTH** | Differential | Original discretised-Arrhenius method from thesis Chapter VII |
+| **Friedman** | Differential | ln(β · dα/dT) = ln(A · f(α)) − Eₐ/(RT) |
+| **FWO** | Integral | ln(β) = const − 1.052 · Eₐ/(RT) |
+| **KAS** | Integral | ln(β/T²) = const − Eₐ/(RT) |
+| **Starink** | Integral | ln(β/T¹·⁹²) = const − 1.0008 · Eₐ/(RT) |
+| **Vyazovkin** | Iterative | Minimizes the non-linear objective Φ(Eₐ) |
+| **KTH** | Differential | Original discretised-Arrhenius method |
 
 ### Bonus Methods
-*   **Coats-Redfern Model Fitting:** Screens 17 candidate models against a model-free reference \(E_a\) to prevent the *kinetic compensation effect* from giving false positives.
-*   **Malek's Method (KTH Full Triplet):** Recovers \(A(\alpha)\) and \(f(\alpha)\) using master-plot identification over 13 standard solid-state models.
-
----
+*   **Coats-Redfern Model Fitting:** Screens 17 candidate models against a model-free reference Eₐ to prevent the *kinetic compensation effect* from giving false positives.
+*   **Malek's Method (KTH Full Triplet):** Recovers A(α) and f(α) using master-plot identification over 13 standard solid-state models.
+  ---
 
 ## 💻 Quick Start
 
