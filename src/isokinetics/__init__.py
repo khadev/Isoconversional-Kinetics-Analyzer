@@ -12,7 +12,7 @@ This package exposes both:
     ``exporter``) that can be used headlessly / in scripts / notebooks.
 """
 
-__version__ = "2.1.1"
+__version__ = "2.1.2"
 __author__ = "Isoconversional Kinetics Toolkit Contributors"
 __license__ = "MIT"
 

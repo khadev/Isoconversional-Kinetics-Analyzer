@@ -3391,6 +3391,7 @@ class KineticsApp(ctk.CTk):
         about_win.geometry("470x340")
         about_win.resizable(False, False)
         about_win.transient(self)
+        about_win.wait_visibility()
         about_win.grab_set()
 
         ctk.CTkLabel(

@@ -24,7 +24,7 @@ Built entirely on **NumPy + pandas** with a strict **Zero-SciPy dependency** for
 
 ---
 
-## 🚀 Key Features (v2.1.1)
+## 🚀 Key Features (v2.1.2)
 
 *   **📥 Smart Import Wizard:** Load raw `.xls`, `.xlsx`, or `.txt` instrument files. Map your X/Y columns manually, auto-detect decomposition peaks, and handle corrupted files via a built-in Manual Data Editor.
 *   **👁️ Mathematical Transparency:** Visually see the math! The GUI dynamically shades the peak area (\(A_{total}\)) and plots the conversion curve \(\alpha = A_i / A_{total}\) with a vertical \(T_{0.5}\) marker.
